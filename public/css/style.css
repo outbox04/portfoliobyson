@@ -343,18 +343,22 @@ body::before {
   color: #0d0b09;
   border-radius: 12px;
   padding: 14px 20px;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1px;
+  font-family: var(--ff-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0px;
+  text-transform: none;
   text-align: center;
+  line-height: 1.5;
   box-shadow: 0 8px 32px rgba(200,146,42,0.4);
 }
 .avatar-badge .badge-num {
   display: block;
   font-family: var(--ff-display);
-  font-size: 28px;
+  font-size: 32px;
   font-weight: 700;
   line-height: 1;
+  letter-spacing: -1px;
 }
 
 .avatar-tag {
@@ -689,10 +693,11 @@ body::before {
   background: var(--gold);
   color: #0d0b09;
   border-radius: 8px;
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+  font-family: var(--ff-body);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: none;
   text-decoration: none;
   transition: var(--transition);
   box-shadow: 0 8px 40px rgba(200,146,42,0.3);
